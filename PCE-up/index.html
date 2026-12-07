@@ -460,6 +460,17 @@
     }, s * 1000);
   });
 
+  // Rastreio da VTurb: repassa o token da Greenn e as UTMs, mas troca o "sck" que veio
+  // da compra principal pelo "sck" DESTE vídeo. Sem isso, a venda é creditada à VSL principal.
+  function linkCompra(base) {
+    var params = new URLSearchParams(window.location.search);
+    var player = document.querySelector("vturb-smartplayer");
+    var chave = player && player.conversionKey;
+    if (chave) params.set("sck", chave); else params.delete("sck");
+    var qs = params.toString();
+    return base + (qs ? "?" + qs : "");
+  }
+
   // Compra em 1 clique: trava duplo clique e repassa o token da Greenn
   window.startLoading = function (button) {
     if (button.getAttribute('data-loading') === 'true') return;
@@ -467,7 +478,7 @@
     if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout');
     button.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><path fill="#ffffff" d="M12,1A11,11,0,1,0,23,12,11,11,0,0,0,12,1Zm0,19a8,8,0,1,1,8-8A8,8,0,0,1,12,20Z" opacity=".25"/><path fill="#ffffff" d="M12,4a8,8,0,0,1,7.89,6.7A1.53,1.53,0,0,0,21.38,12h0a1.5,1.5,0,0,0,1.48-1.75,11,11,0,0,0-21.72,0A1.5,1.5,0,0,0,2.62,12h0a1.53,1.53,0,0,0,1.49-1.3A8,8,0,0,1,12,4Z"><animateTransform attributeName="transform" dur="0.75s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12"/></path></svg>';
     setTimeout(function () {
-      window.location.href = ONE_CLICK_URL + window.location.search;
+      window.location.href = linkCompra(ONE_CLICK_URL);
     }, 400);
   };
 
