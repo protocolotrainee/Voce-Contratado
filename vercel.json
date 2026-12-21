@@ -1,0 +1,144 @@
+{
+  "redirects": [
+    {
+      "source": "/VSL",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/VSL/",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/ADS",
+      "destination": "/ads",
+      "permanent": true
+    },
+    {
+      "source": "/ADS/",
+      "destination": "/ads",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2",
+      "destination": "/ads2",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2/",
+      "destination": "/ads2",
+      "permanent": true
+    },
+    {
+      "source": "/ORG",
+      "destination": "/manychat",
+      "permanent": true
+    },
+    {
+      "source": "/ORG/",
+      "destination": "/manychat",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up",
+      "destination": "/ce-up",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up/",
+      "destination": "/ce-up",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down",
+      "destination": "/ce-down",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down/",
+      "destination": "/ce-down",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado",
+      "destination": "/obrigado-vc",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado/",
+      "destination": "/obrigado-vc",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce",
+      "destination": "/obrigado-ce",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce/",
+      "destination": "/obrigado-ce",
+      "permanent": true
+    },
+    {
+      "source": "/VSL/assets/:path*",
+      "destination": "/assets/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/upsell",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/upsell/:path*",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/downsell",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/downsell/:path*",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/ADS/:path+",
+      "destination": "/ads/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2/:path+",
+      "destination": "/ads2/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/ORG/:path+",
+      "destination": "/manychat/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up/:path+",
+      "destination": "/ce-up/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down/:path+",
+      "destination": "/ce-down/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado/:path+",
+      "destination": "/obrigado-vc/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce/:path+",
+      "destination": "/obrigado-ce/:path+",
+      "permanent": true
+    }
+  ]
+}
