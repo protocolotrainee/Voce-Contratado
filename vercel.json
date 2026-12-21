@@ -1,0 +1,109 @@
+{
+  "redirects": [
+    {
+      "source": "/VSL",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/VSL/",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/ADS",
+      "destination": "/ads",
+      "permanent": true
+    },
+    {
+      "source": "/ADS/",
+      "destination": "/ads",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2",
+      "destination": "/ads2",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2/",
+      "destination": "/ads2",
+      "permanent": true
+    },
+    {
+      "source": "/ORG",
+      "destination": "/manychat",
+      "permanent": true
+    },
+    {
+      "source": "/ORG/",
+      "destination": "/manychat",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up",
+      "destination": "/ce-up",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up/",
+      "destination": "/ce-up",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down",
+      "destination": "/ce-down",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down/",
+      "destination": "/ce-down",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado",
+      "destination": "/obrigado-vc",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado/",
+      "destination": "/obrigado-vc",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce",
+      "destination": "/obrigado-ce",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce/",
+      "destination": "/obrigado-ce",
+      "permanent": true
+    },
+    {
+      "source": "/VSL/assets/:path*",
+      "destination": "/assets/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/upsell",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/upsell/:path*",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/downsell",
+      "destination": "/bio",
+      "permanent": true
+    },
+    {
+      "source": "/downsell/:path*",
+      "destination": "/bio",
+      "permanent": true
+    }
+  ]
+}

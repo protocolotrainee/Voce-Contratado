@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Programa Candidato de Elite</title>
+  <title>Programa Candidato de Elite | Condição especial</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -69,7 +69,7 @@
     .video-placeholder {
       display: flex;
       aspect-ratio: 9 / 16;
-      max-height: 440px;
+      width: 100%;
       margin: 0 auto;
       border: 2px dashed var(--ink-200);
       border-radius: var(--radius-lg);
@@ -292,6 +292,76 @@
       .head p { font-size: var(--text-lg); }
       .offer { padding: 36px 36px 28px; }
     }
+    /* ============ DOWNSELL: duas opções ============ */
+    .options { display: flex; flex-direction: column; gap: 16px; margin-top: 22px; }
+
+    .option {
+      position: relative;
+      border: 1px solid var(--ink-200);
+      border-radius: var(--radius-lg);
+      background: var(--paper-warm);
+      padding: 18px 16px 16px;
+    }
+
+    .option__tag {
+      display: inline-block;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-500);
+      margin-bottom: 10px;
+    }
+
+    .option__head { display: flex; gap: 14px; align-items: center; }
+
+    .option__list { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-direction: column; gap: 6px; }
+    .option__list li { display: flex; gap: 8px; align-items: flex-start; font-size: var(--text-sm); color: var(--ink-700); line-height: 1.45; }
+    .option__list svg { width: 18px; height: 18px; flex: none; margin-top: 1px; color: #0b8f47; }
+
+    .option .price { margin-top: 16px; padding-top: 14px; }
+    .option .price__main { font-size: clamp(2rem, 1.6rem + 1.8vw, 2.5rem); }
+    .option .btn { margin-top: 14px; }
+
+    .botoes { max-width: 400px; margin: 20px auto 0; }
+    /* Downsell: sem o brilho passando; texto pode quebrar em duas linhas */
+    .botoes .btn { white-space: normal; text-align: center; }
+    .botoes .btn::after { display: none; }
+    /* Botão do LinkedIn na cor da marca */
+    .btn--li { background: #0a66c2; box-shadow: 0 6px 18px rgba(10,102,194,.28); }
+    .btn--li:hover { background: #004182; }
+    .btn--li:active { background: #00336a; }
+
+    /* Botões do downsell: mesma largura da VSL, mesma altura, ícone dentro do botão */
+    .escolha { text-align: center; font-size: var(--text-body); font-weight: 700; color: var(--ink-900); margin-bottom: 6px; }
+    .botoes .btn + .btn { margin-top: 12px; }
+    .preco-unico { display: flex; justify-content: center; align-items: center; gap: 8px; margin-bottom: 14px; }
+    .preco-unico__parc { font-size: var(--text-sm); font-weight: 600; color: var(--ink-700); }
+    .preco-unico strong { font-size: var(--text-lg); font-weight: 800; color: var(--ink-900); }
+    .preco-unico__off { font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.04em; padding: 3px 9px; border-radius: var(--radius-full); background: var(--petrol-100); color: var(--petrol-700); }
+
+    .botoes .btn,
+    .botoes .btn-no { position: relative; height: 68px; min-height: 0; margin-top: 0; padding: 8px 52px; font-size: 0.9375rem; }
+    .botoes .btn-no { margin-top: 12px; }
+    .btn__texto { display: block; flex: 1; text-align: center; line-height: 1.25; }
+    .btn__icone {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--paper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn__icone svg { width: 22px; height: 22px; }
+    .btn--li .btn__icone { color: #0a66c2; }
+    .btn:not(.btn--li) .btn__icone { color: #0b8f47; }
+    .head p strong { color: var(--ink-900); }
+    .offer__note { margin-top: 18px; text-align: center; font-size: var(--text-xs); font-weight: 600; color: var(--ink-700); }
   </style>
 
   <!-- Meta Pixel -->
@@ -308,11 +378,11 @@
   src="https://www.facebook.com/tr?id=2066578667489577&ev=PageView&noscript=1"/></noscript>
   <!-- End Meta Pixel -->
 
-  <!-- VTurb: carregamento rápido da VSL do upsell -->
+  <!-- VTurb: carregamento rápido da VSL do downsell -->
   <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
-  <link rel="preload" href="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6b075a3571577403f092b871/v4/player.js" as="script">
+  <link rel="preload" href="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6b072ce36b942a563edd5373/v4/player.js" as="script">
   <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
-  <link rel="preload" href="https://cdn.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/6b07512f0af36d6993457a20/main.m3u8" as="fetch">
+  <link rel="preload" href="https://cdn.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/6b072ae12e83d4daa34bd405/main.m3u8" as="fetch">
   <link rel="dns-prefetch" href="https://cdn.converteai.net">
   <link rel="dns-prefetch" href="https://scripts.converteai.net">
   <link rel="dns-prefetch" href="https://images.converteai.net">
@@ -328,120 +398,51 @@
 <main class="wrap" id="topo">
 
   <div class="head">
-    <h1>Parabéns pela decisão que vai mudar a sua carreira!</h1>
-    <p>Mas antes... eu tenho um presente pra você no vídeo abaixo.</p>
+    <h1>Eu não quero que você fique de fora...</h1>
+    <p>Por isso, acabei de liberar uma condição que eu <strong>nunca fiz</strong>. Assista ao vídeo para entender!</p>
   </div>
 
   <div class="video" id="vsl">
-    <div class="video-label">O presente só é válido enquanto esta página estiver aberta.</div>
-
-    <!-- ===== VTURB: VSL Upsell PCE (player 6b075a3571577403f092b871) ===== -->
-    <vturb-smartplayer id="vid-6b075a3571577403f092b871" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6b075a3571577403f092b871/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+    <!-- ===== VTURB: VSL Downsell PCE (player 6b072ce36b942a563edd5373) ===== -->
+    <vturb-smartplayer id="vid-6b072ce36b942a563edd5373" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6b072ce36b942a563edd5373/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
     <!-- ===== fim do código do VTurb ===== -->
 
     <!-- Some sozinho quando o player do VTurb estiver colado acima -->
     <div class="video-placeholder">Espaço da VSL<br>(vídeo em gravação)</div>
   </div>
 
-  <!-- Botão de compra logo após a VSL (sem recusa). Aparece junto com a oferta, no delay do VTurb. -->
-  <div class="esconder cta-topo" id="cta-topo">
-    <button class="btn cta-button" data-loading="false" onclick="startLoading(this)">
-      <svg class="star"><use href="#star"/></svg>
-      Quero fazer parte do PCE
-      <svg class="star"><use href="#star"/></svg>
-    </button>
-  </div>
-
-  <!-- OFERTA: aparece no segundo do pitch (delay do VTurb) -->
-  <div class="esconder" id="oferta">
-    <div class="offer">
-      <img class="offer__logo" src="/PCE-up/logo-pce.png" alt="Programa Candidato de Elite" />
-
-      <h2 class="promise">O caminho para a aprovação nas <span>melhores vagas</span></h2>
-      <p class="intro">Nós <strong>fazemos o seu LinkedIn</strong> e te <strong>treinamos para as entrevistas</strong> mais competitivas. 1 ano de acompanhamento comigo e com a minha equipe.</p>
-
-      <ul class="items">
-        <li class="item">
-          <span class="item__icon item__icon--li">
-            <!-- Logo "in" do LinkedIn -->
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.2 8.4h3.1V19H5.2V8.4zM6.75 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10.3 8.4h3v1.45h.04c.42-.8 1.44-1.65 2.97-1.65 3.17 0 3.76 2.09 3.76 4.8V19h-3.1v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V19h-3.1V8.4z"/></svg>
-            <span class="item__badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          </span>
-          <span>
-            <span class="item__title">LinkedIn feito para você</span>
-            <span class="item__text">Seção por seção, pra você ser encontrado pelos recrutadores das melhores empresas.</span>
-          </span>
-        </li>
-
-        <li class="item">
-          <span class="item__icon item__icon--mic">
-            <!-- Simulação de entrevista: duas pessoas frente a frente, com balão de fala -->
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="10" r="2.6" fill="currentColor"/><path d="M1.5 20c0-3 2-4.8 4.5-4.8s4.5 1.8 4.5 4.8z" fill="currentColor"/><circle cx="18" cy="10" r="2.6" fill="currentColor"/><path d="M13.5 20c0-3 2-4.8 4.5-4.8s4.5 1.8 4.5 4.8z" fill="currentColor"/><path d="M9.5 2.5h5a1.6 1.6 0 0 1 1.6 1.6v2.2a1.6 1.6 0 0 1-1.6 1.6h-1.6L11.6 9.4V7.9H9.5a1.6 1.6 0 0 1-1.6-1.6V4.1a1.6 1.6 0 0 1 1.6-1.6z" fill="currentColor" opacity=".85"/></svg>
-          </span>
-          <span>
-            <span class="item__title">Treinamentos de entrevista ao vivo</span>
-            <span class="item__text">Mock Interviews para te transformar em um candidato de elite.</span>
-          </span>
-        </li>
-
-        <li class="item">
-          <span class="item__icon item__icon--vid">
-            <!-- Biblioteca de vídeos: pasta com play -->
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h4.2l2.2 2.2h8.6A2.5 2.5 0 0 1 22 8.7v9.8a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5z" fill="currentColor"/><path d="M10.2 10.6v6l5-3z" fill="#0d8f9a"/></svg>
-          </span>
-          <span class="item__body">
-            <span class="item__bonus">Bônus</span>
-            <span class="item__title">Biblioteca de Entrevistas</span>
-            <span class="item__text">Acervo de simulações de entrevista gravadas, com as perguntas que mais caem.</span>
-          </span>
-          <span class="item__gift" aria-hidden="true">🎁</span>
-        </li>
-
-        <li class="item">
-          <span class="item__icon item__icon--wa">
-            <!-- Balão do WhatsApp com telefone -->
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-8.4 14.8L2.2 21.8l4.9-1.3A9.8 9.8 0 1 0 12 2.2z"/><path fill="#14a85a" d="M8.6 7.2c.2 0 .4 0 .6.4l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.2.3-.1.5.4.8 1 1.5 1.6 2 .7.6 1.4 1 2.1 1.3.2.1.4 0 .5-.1l.8-.9c.2-.2.4-.2.6-.1l1.8.9c.2.1.4.2.4.4 0 .5-.1 1.1-.5 1.5-.5.5-1.3.9-2.1.8-1.6-.1-3.1-.9-4.4-2-1.4-1.2-2.4-2.7-2.8-4.2-.2-.8 0-1.6.5-2.2.3-.4.6-.6 1-.6z"/></svg>
-          </span>
-          <span class="item__body">
-            <span class="item__bonus">Bônus</span>
-            <span class="item__title">Grupo de WhatsApp</span>
-            <span class="item__text">Acesso direto a mim e ao meu time pra tirar as dúvidas do seu caso, receber as novidades do LinkedIn e do recrutamento e desafios que te mantêm em ação.</span>
-          </span>
-          <span class="item__gift" aria-hidden="true">🎁</span>
-        </li>
-      </ul>
-
-      <div class="price">
-        <div class="price__from">De <s>R$4.000</s> por</div>
-        <div class="price__main">R$697 <small>à vista</small></div>
-        <div class="price__inst">ou 12x de R$71,66</div>
-        <p class="price__note">Essa oferta só é válida nesta página</p>
-      </div>
-
-      <button class="btn cta-button" data-loading="false" onclick="startLoading(this)">
-        <svg class="star"><use href="#star"/></svg>
-        Quero fazer parte do PCE
-        <svg class="star"><use href="#star"/></svg>
+  <!-- BOTÕES: aparecem no segundo do pitch (delay do VTurb) -->
+  <div class="esconder botoes" id="oferta">
+    <p class="escolha">Escolha a sua opção</p>
+    <div class="preco-unico"><span class="preco-unico__off">50% OFF</span><strong>R$348,50</strong><span class="preco-unico__parc">ou 12x de R$35,83</span></div>
+      <button class="btn btn--li cta-button" data-oferta="linkedin" data-loading="false" onclick="startLoading(this)">
+        <span class="btn__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.2 8.4h3.1V19H5.2V8.4zM6.75 3.5a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6zM10.3 8.4h3v1.45h.04c.42-.8 1.44-1.65 2.97-1.65 3.17 0 3.76 2.09 3.76 4.8V19h-3.1v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V19h-3.1V8.4z"/></svg></span>
+        <span class="btn__texto">Quero o meu LinkedIn feito</span>
       </button>
-
-      <a class="btn-no" id="not-buy-link" href="https://vc.formuladaentrevista.com.br/PCE-down">Não quero no momento</a>
-    </div>
+      <button class="btn cta-button" data-oferta="entrevistas" data-loading="false" onclick="startLoading(this)">
+        <span class="btn__icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="10" r="2.6" fill="currentColor"/><path d="M1.5 20c0-3 2-4.8 4.5-4.8s4.5 1.8 4.5 4.8z" fill="currentColor"/><circle cx="18" cy="10" r="2.6" fill="currentColor"/><path d="M13.5 20c0-3 2-4.8 4.5-4.8s4.5 1.8 4.5 4.8z" fill="currentColor"/><path d="M9.5 2.5h5a1.6 1.6 0 0 1 1.6 1.6v2.2a1.6 1.6 0 0 1-1.6 1.6h-1.6L11.6 9.4V7.9H9.5a1.6 1.6 0 0 1-1.6-1.6V4.1a1.6 1.6 0 0 1 1.6-1.6z" fill="currentColor" opacity=".85"/></svg></span>
+        <span class="btn__texto">Quero o treinamento de entrevistas + acompanhamento</span>
+      </button>
+    <a class="btn-no" id="not-buy-link" href="/obrigado-vc">Não quero no momento</a>
   </div>
 
 </main>
 
 <footer class="footer">
-  <img src="/PCE-up/logo-pce.png" alt="Programa Candidato de Elite" />
+  <img src="/PCE-down/logo-pce.png" alt="Programa Candidato de Elite" />
 </footer>
 
 <script>
   // ===== CONFIGURAÇÃO =====
   // Segundo da VSL em que a oferta aparece (pitch). Atualizar quando o vídeo do VTurb ficar pronto.
-  var CTA_TEMPO = 647; // 10:47 da VSL do upsell
-  // Link one-click do upsell na Greenn (Programa Candidato de Elite, R$697).
-  var ONE_CLICK_URL = "https://payfast.greenn.com.br/one-click/7790";
-  // Para onde vai quem recusa: o downsell (leva o token junto).
-  var DECLINE_URL = "https://vc.formuladaentrevista.com.br/PCE-down";
+  var CTA_TEMPO = 70; // 1:10 da VSL do downsell
+  // Links one-click da Greenn de cada opção (cada oferta libera a sua turma no Club).
+  var ONE_CLICK = {
+    linkedin:    "https://payfast.greenn.com.br/one-click/7843",   // Opção A: LinkedIn feito (oferta 492127)
+    entrevistas: "https://payfast.greenn.com.br/one-click/7844"    // Opção B: Treinamento de entrevistas (oferta 492128)
+  };
+  // Para onde vai quem recusa.
+  var DECLINE_URL = "/obrigado-vc";
   // =========================
 
   // Link de recusa: repassa a query string (token da Greenn) e registra o evento
@@ -449,7 +450,7 @@
     var link = document.getElementById("not-buy-link");
     link.href = DECLINE_URL + window.location.search;
     link.addEventListener("click", function () {
-      if (typeof fbq !== 'undefined') fbq('trackCustom', 'UpsellDecline');
+      if (typeof fbq !== 'undefined') fbq('trackCustom', 'DownsellDecline');
     });
   })();
 
@@ -473,12 +474,14 @@
 
   // Compra em 1 clique: trava duplo clique e repassa o token da Greenn
   window.startLoading = function (button) {
+    var url = ONE_CLICK[button.getAttribute('data-oferta')];
+    if (!url) { console.warn('Link one-click desta opção ainda não foi configurado.'); return; }
     if (button.getAttribute('data-loading') === 'true') return;
-    button.setAttribute('data-loading', 'true');
-    if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout');
+    document.querySelectorAll('.cta-button').forEach(function (b) { b.setAttribute('data-loading', 'true'); });
+    if (typeof fbq !== 'undefined') fbq('track', 'InitiateCheckout', { content_name: button.getAttribute('data-oferta') });
     button.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"><path fill="#ffffff" d="M12,1A11,11,0,1,0,23,12,11,11,0,0,0,12,1Zm0,19a8,8,0,1,1,8-8A8,8,0,0,1,12,20Z" opacity=".25"/><path fill="#ffffff" d="M12,4a8,8,0,0,1,7.89,6.7A1.53,1.53,0,0,0,21.38,12h0a1.5,1.5,0,0,0,1.48-1.75,11,11,0,0,0-21.72,0A1.5,1.5,0,0,0,2.62,12h0a1.53,1.53,0,0,0,1.49-1.3A8,8,0,0,1,12,4Z"><animateTransform attributeName="transform" dur="0.75s" repeatCount="indefinite" type="rotate" values="0 12 12;360 12 12"/></path></svg>';
     setTimeout(function () {
-      window.location.href = linkCompra(ONE_CLICK_URL);
+      window.location.href = linkCompra(url);
     }, 400);
   };
 

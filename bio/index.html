@@ -3,19 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
 <!-- VTurb: otimização de velocidade do player da VSL (código fornecido pelo VTurb) -->
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
-<link rel="preload" href="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/ab-test/6b15b430713d6d94ec43f96f/player.js" as="script">
+<link rel="preload" href="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6ad7c1b15b97ed1e8f512926/v4/player.js" as="script">
 <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="preload" href="https://cdn.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/6ad7c03cb1390d33e6d75bf9/main.m3u8" as="fetch">
 <link rel="dns-prefetch" href="https://cdn.converteai.net">
 <link rel="dns-prefetch" href="https://scripts.converteai.net">
 <link rel="dns-prefetch" href="https://images.converteai.net">
-<link rel="dns-prefetch" href="https://m3u8.vturb.net">
 <link rel="dns-prefetch" href="https://license.vturb.com">
 <script>
-// As imagens usam o caminho completo /VSL/assets/..., que funciona com ou sem barra no fim do endereço.
-// Só ao abrir o arquivo direto no computador (sem servidor) o caminho é trocado para ../VSL/assets/..., para a prévia local funcionar.
+// As imagens usam o caminho completo /assets/..., que funciona com ou sem barra no fim do endereço.
+// Só ao abrir o arquivo direto no computador (sem servidor) o caminho é trocado para assets/..., para a prévia local funcionar.
 if (location.protocol === 'file:') {
   new MutationObserver(function (mudancas) {
     mudancas.forEach(function (m) {
@@ -23,7 +22,7 @@ if (location.protocol === 'file:') {
         if (n.tagName === 'IMG' || n.tagName === 'VIDEO') {
           ['src', 'poster'].forEach(function (at) {
             var s = n.getAttribute(at);
-            if (s && s.indexOf('/VSL/assets/') === 0) n.setAttribute(at, '..' + s);
+            if (s && s.indexOf('/assets/') === 0) n.setAttribute(at, s.slice(5));
           });
         }
       });
@@ -39,8 +38,8 @@ if (location.protocol === 'file:') {
 <meta property="og:site_name" content="Você Contratado">
 <meta property="og:title" content="Você Contratado">
 <meta property="og:description" content="Descubra como conseguir o seu próximo emprego em até 8 semanas com o Método VOCE.">
-<meta property="og:url" content="https://vc.formuladaentrevista.com.br/ADS">
-<meta property="og:image" content="https://vc.formuladaentrevista.com.br/VSL/assets/og/og-voce-contratado.jpg">
+<meta property="og:url" content="https://rodrigomagno.com/bio">
+<meta property="og:image" content="https://rodrigomagno.com/assets/og/og-voce-contratado.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo Você Contratado">
@@ -462,14 +461,6 @@ a:hover{color:var(--color-link-hover)}
   .numbers{grid-template-columns:1fr 1fr}
   .number{padding:var(--space-4)}
 }
-
-/* Página de tráfego: a headline vem do VTurb, então o topo tem só o vídeo */
-.hero__grid{grid-template-areas:"video" "cta"}
-.hero__cta-wrap{grid-area:cta}
-/* A headline do VTurb fica dentro da caixa do player: sem sombra, para ela não parecer um cartão */
-.hero__video vturb-smartplayer{box-shadow:none}
-/* Tudo o que fica escondido até o pitch: o VTurb mostra no minuto configurado em "Mostrar conteúdo oculto" */
-.esconder{display:none}
 </style>
 
 <!-- Meta Pixel (mesmo pixel do Respostas que Aprovam) -->
@@ -484,13 +475,13 @@ a:hover{color:var(--color-link-hover)}
 </script>
 <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=2066578667489577&ev=PageView&noscript=1"/></noscript>
-<!-- Microsoft Clarity (projeto "Você Contratado - ADS"): mapa de calor de cliques, rolagem e gravações das visitas -->
+<!-- Microsoft Clarity (projeto "Você Contratado - Bio"): mapa de calor de cliques, rolagem e gravações das visitas -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
         t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "z59w6uyrzk");
+    })(window, document, "clarity", "script", "z59ut6qmmk");
 </script>
 </head>
 <body>
@@ -537,24 +528,24 @@ a:hover{color:var(--color-link-hover)}
 <!-- Seção 1: Hero -->
 <section class="hero">
   <div class="container hero__grid">
-    <div class="hero__video">
-      <!-- VTurb: teste A/B das leads novas da VSL, cada uma com a sua headline (código fornecido pelo VTurb) -->
-      <vturb-smartplayer id="ab-6b15b430713d6d94ec43f96f" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/ab-test/6b15b430713d6d94ec43f96f/player.js", s.async=!0,document.head.appendChild(s); </script>
+    <div class="hero__head">
+      <h1>Pode tacar <span class="hero__fire">fogo</span> no seu currículo!</h1>
+      <p class="hero__sub">Você não vai mais precisar dele. Entenda como conseguir o seu próximo emprego em até 8 semanas no vídeo abaixo:</p>
     </div>
-    <div class="hero__cta-wrap esconder">
+    <div class="hero__video">
+      <!-- VTurb: player da VSL (código fornecido pelo VTurb) -->
+      <vturb-smartplayer id="vid-6ad7c1b15b97ed1e8f512926" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/9e40ab62-4433-4966-a250-5dbca93b621c/players/6ad7c1b15b97ed1e8f512926/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+    </div>
     <div class="hero__cta">
-      <div class="social-proof"><div class="social-proof__faces" aria-hidden="true"><img src="/VSL/assets/depoimentos/avatars/amanda.webp" alt=""><img src="/VSL/assets/depoimentos/avatars/renzo.webp" alt=""><img src="/VSL/assets/depoimentos/avatars/ana.webp" alt=""><img src="/VSL/assets/depoimentos/avatars/barbara.webp" alt=""><img src="/VSL/assets/depoimentos/avatars/thais.webp" alt=""></div><span>+1.000 alunos</span></div>
+      <div class="social-proof"><div class="social-proof__faces" aria-hidden="true"><img src="/assets/depoimentos/avatars/amanda.webp" alt=""><img src="/assets/depoimentos/avatars/renzo.webp" alt=""><img src="/assets/depoimentos/avatars/ana.webp" alt=""><img src="/assets/depoimentos/avatars/barbara.webp" alt=""><img src="/assets/depoimentos/avatars/thais.webp" alt=""></div><span>+1.000 alunos</span></div>
       <a class="btn btn--primary" href="https://payfast.greenn.com.br/185723/offer/PY8Q2A?ch_id=141892" data-checkout>Quero meu próximo emprego</a>
       <ul class="kit">
         <li><svg class="ico ico-sm"><use href="#i-shield"/></svg>7 dias de garantia</li>
         <li><svg class="ico ico-sm"><use href="#i-zap"/></svg>Acesso imediato e vitalício</li>
       </ul>
     </div>
-    </div>
   </div>
 </section>
-
-<div class="esconder">
 
 <!-- Seção 2: Paliativo -->
 <section class="section section--petrol">
@@ -568,7 +559,7 @@ a:hover{color:var(--color-link-hover)}
         <div class="dor"><span class="dor__ico"><svg class="ico"><use href="#i-hand"/></svg></span><p>Conta nos dedos as entrevistas que fez nos últimos meses.</p></div>
         <div class="dor"><span class="dor__ico"><svg class="ico"><use href="#i-nervous"/></svg></span><p>Quando finalmente consegue uma entrevista, recebe um <strong class="txt-no">NÃO</strong>.</p></div>
       </div>
-      <div class="dores__photo"><img src="/VSL/assets/dores/foto-dores.webp" alt="Candidata frustrada com a busca por emprego" loading="lazy"></div>
+      <div class="dores__photo"><img src="/assets/dores/foto-dores.webp" alt="Candidata frustrada com a busca por emprego" loading="lazy"></div>
       <div class="dores__col dores__col--right">
         <div class="dor"><span class="dor__ico"><svg class="ico"><use href="#i-dollar"/></svg></span><p>Sabe que poderia ter um salário mais alto.</p></div>
         <div class="dor"><span class="dor__ico"><svg class="ico"><use href="#i-briefcase"/></svg></span><p>Mas conseguir um bom emprego hoje parece quase impossível.</p></div>
@@ -588,12 +579,12 @@ a:hover{color:var(--color-link-hover)}
           <li><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg><span>Improvisa respostas e fica nervoso na hora da entrevista</span></li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg><span>Recebe mais um e-mail automático com um <strong class="txt-no">NÃO</strong>.</span></li>
         </ul>
-        <div class="vs-media"><video data-src="/VSL/assets/comparativo/jeito-antigo.mp4" poster="/VSL/assets/comparativo/jeito-antigo.webp" muted loop playsinline preload="none" aria-label="Candidata frustrada procurando emprego do jeito antigo"></video></div>
+        <div class="vs-media"><video data-src="/assets/comparativo/jeito-antigo.mp4" poster="/assets/comparativo/jeito-antigo.webp" muted loop playsinline preload="none" aria-label="Candidata frustrada procurando emprego do jeito antigo"></video></div>
       </div>
       <span class="vs-badge" aria-hidden="true">VS</span>
       <div class="vs-card vs-card--new">
         <span class="vs-pill vs-pill--new">Aluno do Você Contratado</span>
-        <div class="vs-media"><video data-src="/VSL/assets/comparativo/aluno-vc.mp4" poster="/VSL/assets/comparativo/aluno-vc.webp" muted loop playsinline preload="none" aria-label="Aluna do Você Contratado confiante em uma entrevista"></video></div>
+        <div class="vs-media"><video data-src="/assets/comparativo/aluno-vc.mp4" poster="/assets/comparativo/aluno-vc.webp" muted loop playsinline preload="none" aria-label="Aluna do Você Contratado confiante em uma entrevista"></video></div>
         <ul class="vs-list">
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>É encontrado por recrutadores no LinkedIn</span></li>
           <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>Pelo menos 1 entrevista por semana</span></li>
@@ -614,51 +605,51 @@ a:hover{color:var(--color-link-hover)}
 
     <div class="proofs">
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/amanda.webp" style="object-position:50% 53%" alt="Foto de Amanda" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/amanda.webp" style="object-position:50% 53%" alt="Foto de Amanda" loading="lazy"></div>
         <div class="proof__body">
-          <div class="proof__head"><span class="proof__name">Amanda</span><img class="co-logo" style="height:31px" src="/VSL/assets/depoimentos/logos/vale.webp" alt="" loading="lazy"></div>
+          <div class="proof__head"><span class="proof__name">Amanda</span><img class="co-logo" style="height:31px" src="/assets/depoimentos/logos/vale.webp" alt="" loading="lazy"></div>
           <p class="proof__desc">Contratada como engenheira na Vale.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-04-amanda.webp" alt="Print da mensagem de Amanda" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-04-amanda.webp" alt="Print da mensagem de Amanda" loading="lazy"></div>
         </div>
       </figure>
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/renzo.webp" style="object-position:50% 29%" alt="Foto de Renzo" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/renzo.webp" style="object-position:50% 29%" alt="Foto de Renzo" loading="lazy"></div>
         <div class="proof__body">
-          <div class="proof__head"><span class="proof__name">Renzo</span><img class="co-logo" style="height:34px" src="/VSL/assets/depoimentos/logos/suzano.webp" alt="" loading="lazy"></div>
+          <div class="proof__head"><span class="proof__name">Renzo</span><img class="co-logo" style="height:34px" src="/assets/depoimentos/logos/suzano.webp" alt="" loading="lazy"></div>
           <p class="proof__desc">Selecionado para o programa de formação de executivos da Suzano.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-02-renzo.webp" alt="Print da mensagem de Renzo" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-02-renzo.webp" alt="Print da mensagem de Renzo" loading="lazy"></div>
         </div>
       </figure>
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/barbara.webp" style="object-position:50% 58%" alt="Foto de Bárbara" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/barbara.webp" style="object-position:50% 58%" alt="Foto de Bárbara" loading="lazy"></div>
         <div class="proof__body">
-          <div class="proof__head"><span class="proof__name">Bárbara</span><img class="co-logo" style="height:25px" src="/VSL/assets/depoimentos/logos/jsl.webp" alt="" loading="lazy"></div>
+          <div class="proof__head"><span class="proof__name">Bárbara</span><img class="co-logo" style="height:25px" src="/assets/depoimentos/logos/jsl.webp" alt="" loading="lazy"></div>
           <p class="proof__desc">Aprovada no trainee da JSL. O CEO ligou por vídeo para contar.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-05-barbara.webp" alt="Print da mensagem de Bárbara" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-05-barbara.webp" alt="Print da mensagem de Bárbara" loading="lazy"></div>
         </div>
       </figure>
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/thais.webp" style="object-position:50% 0%" alt="Foto de Thais" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/thais.webp" style="object-position:50% 0%" alt="Foto de Thais" loading="lazy"></div>
         <div class="proof__body">
-          <div class="proof__head"><span class="proof__name">Thais</span><img class="co-logo" style="height:34px" src="/VSL/assets/depoimentos/logos/suzano.webp" alt="" loading="lazy"></div>
+          <div class="proof__head"><span class="proof__name">Thais</span><img class="co-logo" style="height:34px" src="/assets/depoimentos/logos/suzano.webp" alt="" loading="lazy"></div>
           <p class="proof__desc">Aprovada no trainee da Suzano.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-06-thais.webp" alt="Print da mensagem de Thais" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-06-thais.webp" alt="Print da mensagem de Thais" loading="lazy"></div>
         </div>
       </figure>
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/bruno.webp" style="object-position:50% 50%" alt="Foto de Bruno" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/bruno.webp" style="object-position:50% 50%" alt="Foto de Bruno" loading="lazy"></div>
         <div class="proof__body">
-          <div class="proof__head"><span class="proof__name">Bruno</span><img class="co-logo" style="height:23px" src="/VSL/assets/depoimentos/logos/liguelead.webp" alt="" loading="lazy"></div>
+          <div class="proof__head"><span class="proof__name">Bruno</span><img class="co-logo" style="height:23px" src="/assets/depoimentos/logos/liguelead.webp" alt="" loading="lazy"></div>
           <p class="proof__desc">Depois de vários currículos e negativas, contratado como Especialista Comercial.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-07-bruno.webp" alt="Print da mensagem de Bruno" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-07-bruno.webp" alt="Print da mensagem de Bruno" loading="lazy"></div>
         </div>
       </figure>
       <figure class="proof proof--featured">
-        <div class="proof__photo"><img src="/VSL/assets/depoimentos/fotos/marcelino.webp" style="object-position:50% 50%" alt="Foto de Marcelino" loading="lazy"></div>
+        <div class="proof__photo"><img src="/assets/depoimentos/fotos/marcelino.webp" style="object-position:50% 50%" alt="Foto de Marcelino" loading="lazy"></div>
         <div class="proof__body">
           <div class="proof__head"><span class="proof__name">Marcelino</span></div>
           <p class="proof__desc">Contratado no Hospital Estadual de Goiânia.</p>
-          <div class="proof__img proof__img--real"><img src="/VSL/assets/depoimentos/prints/print-15-marcelino.webp" alt="Print da mensagem de Marcelino" loading="lazy"></div>
+          <div class="proof__img proof__img--real"><img src="/assets/depoimentos/prints/print-15-marcelino.webp" alt="Print da mensagem de Marcelino" loading="lazy"></div>
         </div>
       </figure>
     </div>
@@ -666,19 +657,19 @@ a:hover{color:var(--color-link-hover)}
     <h3 class="h3 carousel__title">E muitos mais</h3>
     <div class="carousel" aria-label="Mais prints de alunos">
       <div class="carousel__track" tabindex="0">
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-19-thais.webp" alt="Print da mensagem de Thais" loading="lazy"></div><figcaption><span class="proof__who"><strong>Thais</strong></span>Abordada por 4 recrutadores na primeira semana e recebeu uma proposta de consultoria.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-08-barbara.webp" alt="Print da mensagem de Bárbara" loading="lazy"></div><figcaption><span class="proof__who"><strong>Bárbara</strong></span>Aprovada no trainee da Romi.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-18-ana.webp" alt="Print da mensagem de Ana" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ana</strong></span>Abordada para vaga na XP Inc.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-03-renzo.webp" alt="Print da mensagem de Renzo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Renzo</strong></span>Vaga 100% remota, com salário em dólar.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-16-alexandre.webp" alt="Print da mensagem de Alexandre" loading="lazy"></div><figcaption><span class="proof__who"><strong>Alexandre</strong></span>Abordado para vaga tech na Faria Lima.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-09-mateus.webp" alt="Print da mensagem de Mateus" loading="lazy"></div><figcaption><span class="proof__who"><strong>Mateus</strong></span>Selecionado para a penúltima etapa do CEO por Um Mês, da Adecco.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-01-ana.webp" alt="Print da mensagem de Ana" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ana</strong></span>Abordada por uma empresa no LinkedIn 3 dias depois de ajustar o perfil.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-10-max.webp" alt="Print da mensagem de Max" loading="lazy"></div><figcaption><span class="proof__who"><strong>Max</strong></span>Aprovado como Analista de RH, com salário acima do que esperava.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-11-ubaldo.webp" alt="Print da mensagem de Ubaldo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ubaldo</strong></span>Contratado na primeira entrevista depois do curso.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-17-alexandre.webp" alt="Print da mensagem de Alexandre" loading="lazy"></div><figcaption><span class="proof__who"><strong>Alexandre</strong></span>Abordado pela DBC Company para vaga 100% remota.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-12-aureline.webp" alt="Print da mensagem de Aureline" loading="lazy"></div><figcaption><span class="proof__who"><strong>Aureline</strong></span>Aprovada fazendo exatamente o que aprendeu no curso.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-13-diogo.webp" alt="Print da mensagem de Diogo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Diogo</strong></span>Duas entrevistas, duas propostas na mesa.</figcaption></figure>
-        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/VSL/assets/depoimentos/prints/print-14-manuelly.webp" alt="Print da mensagem de Manuelly" loading="lazy"></div><figcaption><span class="proof__who"><strong>Manuelly</strong></span>Contrato assinado depois de uma entrevista tranquila e objetiva.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-19-thais.webp" alt="Print da mensagem de Thais" loading="lazy"></div><figcaption><span class="proof__who"><strong>Thais</strong></span>Abordada por 4 recrutadores na primeira semana e recebeu uma proposta de consultoria.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-08-barbara.webp" alt="Print da mensagem de Bárbara" loading="lazy"></div><figcaption><span class="proof__who"><strong>Bárbara</strong></span>Aprovada no trainee da Romi.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-18-ana.webp" alt="Print da mensagem de Ana" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ana</strong></span>Abordada para vaga na XP Inc.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-03-renzo.webp" alt="Print da mensagem de Renzo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Renzo</strong></span>Vaga 100% remota, com salário em dólar.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-16-alexandre.webp" alt="Print da mensagem de Alexandre" loading="lazy"></div><figcaption><span class="proof__who"><strong>Alexandre</strong></span>Abordado para vaga tech na Faria Lima.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-09-mateus.webp" alt="Print da mensagem de Mateus" loading="lazy"></div><figcaption><span class="proof__who"><strong>Mateus</strong></span>Selecionado para a penúltima etapa do CEO por Um Mês, da Adecco.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-01-ana.webp" alt="Print da mensagem de Ana" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ana</strong></span>Abordada por uma empresa no LinkedIn 3 dias depois de ajustar o perfil.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-10-max.webp" alt="Print da mensagem de Max" loading="lazy"></div><figcaption><span class="proof__who"><strong>Max</strong></span>Aprovado como Analista de RH, com salário acima do que esperava.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-11-ubaldo.webp" alt="Print da mensagem de Ubaldo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Ubaldo</strong></span>Contratado na primeira entrevista depois do curso.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-17-alexandre.webp" alt="Print da mensagem de Alexandre" loading="lazy"></div><figcaption><span class="proof__who"><strong>Alexandre</strong></span>Abordado pela DBC Company para vaga 100% remota.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-12-aureline.webp" alt="Print da mensagem de Aureline" loading="lazy"></div><figcaption><span class="proof__who"><strong>Aureline</strong></span>Aprovada fazendo exatamente o que aprendeu no curso.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-13-diogo.webp" alt="Print da mensagem de Diogo" loading="lazy"></div><figcaption><span class="proof__who"><strong>Diogo</strong></span>Duas entrevistas, duas propostas na mesa.</figcaption></figure>
+        <figure class="proof carousel__item"><div class="proof__img proof__img--real"><img data-src="/assets/depoimentos/prints/print-14-manuelly.webp" alt="Print da mensagem de Manuelly" loading="lazy"></div><figcaption><span class="proof__who"><strong>Manuelly</strong></span>Contrato assinado depois de uma entrevista tranquila e objetiva.</figcaption></figure>
       </div>
       <div class="carousel__nav">
         <button class="carousel__btn" type="button" data-dir="-1" aria-label="Prints anteriores"><svg class="ico"><use href="#i-chevron-left"/></svg></button>
@@ -737,7 +728,7 @@ a:hover{color:var(--color-link-hover)}
   <div class="container">
     <h2 class="h2">Conheça quem vai te guiar</h2>
     <div class="expert">
-      <div class="photo photo--real"><img src="/VSL/assets/autoridade/professor.webp" alt="Foto do professor do Você Contratado" loading="lazy"></div>
+      <div class="photo photo--real"><img src="/assets/autoridade/professor.webp" alt="Foto do professor do Você Contratado" loading="lazy"></div>
       <div class="expert__text">
         <p>Eu sou um profissional, como você, mas que entendeu como o jogo do recrutamento funciona. Já fui candidato, já fui o gestor que contrata e já preparei <strong>mais de 1.000 profissionais para conseguirem um novo emprego.</strong></p>
         <p>Ao longo da minha carreira, estive nos dois lados da mesa. Como candidato, fui aprovado em alguns dos processos seletivos mais concorridos do Brasil, como o trainee da Suzano, com 35 mil inscritos e apenas 30 aprovados, e o da Ferrero. Como gestor, conduzi mais de 200 entrevistas e decidia quem seria aprovado.</p>
@@ -755,7 +746,7 @@ a:hover{color:var(--color-link-hover)}
 <!-- Seção 6: Entregáveis e oferta -->
 <section class="section section--warm" id="entregaveis">
   <div class="container">
-    <img class="section-logo" src="/VSL/assets/logo/logo-black.webp" alt="Você Contratado" loading="lazy">
+    <img class="section-logo" src="/assets/logo/logo-black.webp" alt="Você Contratado" loading="lazy">
     <h2 class="h2 h2--center">Tudo o que você recebe ao entrar hoje:</h2>
 
     <div class="group-title"><h3 class="h3 txt-petrol">O Você Contratado</h3></div>
@@ -764,19 +755,19 @@ a:hover{color:var(--color-link-hover)}
         <div class="card__icon"><svg class="ico ico-lg"><use href="#i-video"/></svg></div>
         <h4 class="card__title">Aulas do Método VOCE</h4>
         <p class="card__text">O passo a passo das 4 etapas: Vitrine Profissional, Oportunidades Ocultas, Conteúdo e Entrega. Do perfil no LinkedIn até a proposta na mesa.</p>
-        <img class="deliv-mockup" src="/VSL/assets/mockup/aulas-mockup.webp" alt="Aula do Método VOCE com o professor" loading="lazy">
+        <img class="deliv-mockup" src="/assets/mockup/aulas-mockup.webp" alt="Aula do Método VOCE com o professor" loading="lazy">
       </article>
       <article class="card">
         <div class="card__icon"><svg class="ico ico-lg"><use href="#i-bot"/></svg></div>
         <h4 class="card__title">Robôs VOCE</h4>
         <p class="card__text">Agentes de inteligência artificial que executam cada etapa com você. Montam o seu perfil, revisam o seu LinkedIn, encontram vagas, preparam as suas respostas e treinam você para a entrevista.</p>
-        <img class="deliv-mockup" src="/VSL/assets/mockup/robos-mockup.webp" alt="Robôs VOCE conectando LinkedIn, vagas, mensagens e entrevistas" loading="lazy">
+        <img class="deliv-mockup" src="/assets/mockup/robos-mockup.webp" alt="Robôs VOCE conectando LinkedIn, vagas, mensagens e entrevistas" loading="lazy">
       </article>
       <article class="card">
         <div class="card__icon"><svg class="ico ico-lg"><use href="#i-clipboard"/></svg></div>
         <h4 class="card__title">Kit Rápido Entrevista</h4>
         <p class="card__text">Materiais de consulta rápida para revisar antes da entrevista.</p>
-        <img class="deliv-mockup" src="/VSL/assets/mockup/kit-mockup.webp" alt="Guia Prático das Respostas que Aprovam, Manual de Linguagem Corporal e Checklist Pré-Entrevista" loading="lazy">
+        <img class="deliv-mockup" src="/assets/mockup/kit-mockup.webp" alt="Guia Prático das Respostas que Aprovam, Manual de Linguagem Corporal e Checklist Pré-Entrevista" loading="lazy">
       </article>
     </div>
 
@@ -933,28 +924,14 @@ a:hover{color:var(--color-link-hover)}
   </div>
 </section>
 
-</div>
-
 </main>
 
 <footer class="footer">
   <div class="container footer__inner">
-    <img src="/VSL/assets/logo/logo-white.webp" alt="Você Contratado" loading="lazy">
+    <img src="/assets/logo/logo-white.webp" alt="Você Contratado" loading="lazy">
     <span>© 2026 Você Contratado</span>
   </div>
 </footer>
-
-
-<!-- Quando a página abre, recalcula o carrossel de prints (ele foi montado enquanto estava escondido) -->
-<script>
-(function () {
-  var bloco = document.querySelector('main > .esconder'); if (!bloco) return;
-  var mo = new MutationObserver(function () {
-    if (getComputedStyle(bloco).display !== 'none') { window.dispatchEvent(new Event('resize')); mo.disconnect(); }
-  });
-  mo.observe(bloco, { attributes: true, attributeFilter: ['style', 'class'] });
-})();
-</script>
 
 <script>
 // Carrossel de prints infinito: ao passar do último, volta para o primeiro (e vice-versa)
@@ -983,7 +960,7 @@ document.querySelectorAll('.carousel').forEach(function(c){
   function carregar() {
     c.querySelectorAll('img[data-src]').forEach(function (img) {
       var s = img.getAttribute('data-src');
-      if (location.protocol === 'file:' && s.indexOf('/VSL/') === 0) s = '..' + s;
+      if (location.protocol === 'file:' && s.indexOf('/assets/') === 0) s = s.slice(5);
       img.src = s; img.removeAttribute('data-src');
     });
   }
@@ -1001,7 +978,7 @@ document.querySelectorAll('.carousel').forEach(function(c){
   var videos = document.querySelectorAll('video[data-src]');
   function carregar(v) {
     var s = v.getAttribute('data-src');
-    if (location.protocol === 'file:' && s.indexOf('/VSL/') === 0) s = '..' + s;
+    if (location.protocol === 'file:' && s.indexOf('/assets/') === 0) s = s.slice(5);
     v.src = s; v.removeAttribute('data-src');
     var p = v.play(); if (p && p.catch) p.catch(function () {});
   }
@@ -1022,8 +999,6 @@ document.querySelectorAll('.carousel').forEach(function(c){
 (function () {
   var marcas = [10, 25, 50, 75, 90], disparado = {};
   window.addEventListener('scroll', function () {
-    var oculto = document.querySelector('main > .esconder');
-    if (oculto && getComputedStyle(oculto).display === 'none') return;
     var topo = window.scrollY || document.documentElement.scrollTop;
     var altura = document.documentElement.scrollHeight - document.documentElement.clientHeight;
     var pct = altura > 0 ? Math.round((topo / altura) * 100) : 0;
