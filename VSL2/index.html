@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- VTurb: otimização de velocidade do player (trocar o link do player.js pelo do teste A/B novo) -->
+<script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="dns-prefetch" href="https://cdn.converteai.net">
+<link rel="dns-prefetch" href="https://scripts.converteai.net">
+<link rel="dns-prefetch" href="https://images.converteai.net">
+<link rel="dns-prefetch" href="https://m3u8.vturb.net">
+<link rel="dns-prefetch" href="https://license.vturb.com">
+<title>Você Contratado</title>
+<meta name="description" content="Descubra como conseguir o seu próximo emprego em até 8 semanas.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Você Contratado">
+<meta property="og:title" content="Você Contratado">
+<meta property="og:description" content="Descubra como conseguir o seu próximo emprego em até 8 semanas.">
+<meta property="og:url" content="https://vc.formuladaentrevista.com.br/VSL2">
+<meta property="og:image" content="https://vc.formuladaentrevista.com.br/VSL/assets/og/og-voce-contratado.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Roboto:wght@600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:#363636;font-family:'Inter',-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:flex;flex-direction:column}
+
+/* Faixa de urgência: a data é a de hoje no horário de Brasília (preenchida pelo script logo abaixo dela) */
+.faixa{background:#000;padding:10px}
+.faixa h2{margin:0;font-family:'Roboto',sans-serif;font-weight:600;font-size:33px;line-height:1;color:#fff;text-align:center;text-transform:uppercase}
+
+.palco{flex:1;padding:10px 0 40px}
+.player{max-width:400px;width:100%;margin:0 auto}
+
+/* Botão de compra: escondido até o pitch. O VTurb mostra no minuto configurado em "Mostrar conteúdo oculto" */
+.esconder{display:none}
+.cta{max-width:400px;margin:20px auto 0;padding:0 15px}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;justify-content:center;width:100%;padding:16px 26px;border-radius:8px;background:#0b8f47;color:#fff;font-weight:700;font-size:1.125rem;text-decoration:none;text-align:center;box-shadow:0 6px 18px rgba(11,143,71,.28);transition:background .2s}
+.btn:hover{background:#087a3c}
+.btn:active{background:#066a33}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;z-index:-1;background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:brilho 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes brilho{0%{left:-60%}60%,100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.btn::after{animation:none}}
+
+.rodape{padding:24px 15px;text-align:center;font-size:12px;color:#6f6d7a}
+
+@media (max-width:767px){
+  .faixa h2{font-size:25px;margin:0 15px}
+}
+</style>
+
+<!-- Meta Pixel (mesmo pixel do Respostas que Aprovam) -->
+<script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2066578667489577');
+  fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=2066578667489577&ev=PageView&noscript=1"/></noscript>
+<!-- Microsoft Clarity (projeto "Você Contratado - ADS"). Se quiser separar os dados da página nova, criar um projeto no Clarity e trocar o id -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "z59w6uyrzk");
+</script>
+</head>
+<body>
+
+<header class="faixa">
+  <h2 id="faixa-texto">ESSE VÍDEO SAI DO AR HOJE</h2>
+</header>
+<script>
+(function () {
+  var hoje = new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric' });
+  document.getElementById('faixa-texto').textContent = 'ESSE VÍDEO SAI DO AR HOJE, ' + hoje;
+})();
+</script>
+
+<main class="palco">
+  <div class="player">
+    <!-- VTURB: colar aqui o embed do teste A/B da VSL nova (sem headline). Apagar a caixa preta abaixo. -->
+    <div style="position:relative;width:100%;padding:177.77777777777777% 0 0;background:#000;border-radius:4px">
+      <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;text-align:center;padding:20px">Embed do VTurb vai aqui</span>
+    </div>
+  </div>
+
+  <div class="cta esconder">
+    <a class="btn" href="https://payfast.greenn.com.br/185723/offer/PY8Q2A?ch_id=141892" data-checkout>Quero meu próximo emprego</a>
+  </div>
+</main>
+
+<footer class="rodape">© 2026 Você Contratado. Todos os direitos reservados.</footer>
+
+<!-- Repasse de rastreio para o checkout da Greenn: UTMs, src, sck, a_id e identificadores de clique da Meta (fbclid, fbc, fbp). Não remover. -->
+<script>
+(function () {
+  var DOMINIO_CHECKOUT = 'payfast.greenn.com.br';
+
+  function getCookie(nome) {
+    var m = document.cookie.match('(^|;)\\s*' + nome + '\\s*=\\s*([^;]+)');
+    return m ? m.pop() : '';
+  }
+  function getParam(nome) {
+    return new URLSearchParams(window.location.search).get(nome) || '';
+  }
+  function montarFbc() {
+    var fbc = getCookie('_fbc');
+    if (fbc) return fbc;
+    var fbclid = getParam('fbclid');
+    return fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : '';
+  }
+  function pegarFbclid() {
+    var fbclid = getParam('fbclid');
+    if (fbclid) return fbclid;
+    var partes = getCookie('_fbc').split('.');
+    return partes.length >= 4 ? partes.slice(3).join('.') : '';
+  }
+  function dados() {
+    var d = { fbclid: pegarFbclid(), fbc: montarFbc(), fbp: getCookie('_fbp') };
+    ['src', 'sck', 'a_id', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
+      .forEach(function (k) { d[k] = getParam(k); });
+    return d;
+  }
+  function acrescentar(url, d) {
+    try {
+      var u = new URL(url, window.location.origin);
+      if (u.hostname.indexOf(DOMINIO_CHECKOUT) === -1) return url;
+      Object.keys(d).forEach(function (k) {
+        if (d[k] && !u.searchParams.get(k)) u.searchParams.set(k, d[k]);
+      });
+      return u.toString();
+    } catch (e) { return url; }
+  }
+  function tratarLinks() {
+    var d = dados(), links = document.querySelectorAll('a[href]');
+    for (var i = 0; i < links.length; i++) {
+      var novo = acrescentar(links[i].href, d);
+      if (novo !== links[i].href) links[i].href = novo;
+    }
+  }
+  tratarLinks();
+  window.addEventListener('load', function () { setTimeout(tratarLinks, 800); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var novo = acrescentar(a.href, dados());
+    if (novo !== a.href) a.href = novo;
+  }, true);
+})();
+</script>
+</body>
+</html>
