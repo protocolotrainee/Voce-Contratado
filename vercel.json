@@ -104,6 +104,41 @@
       "source": "/downsell/:path*",
       "destination": "/bio",
       "permanent": true
+    },
+    {
+      "source": "/ADS/:path+",
+      "destination": "/ads/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/ADS2/:path+",
+      "destination": "/ads2/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/ORG/:path+",
+      "destination": "/manychat/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-up/:path+",
+      "destination": "/ce-up/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/PCE-down/:path+",
+      "destination": "/ce-down/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado/:path+",
+      "destination": "/obrigado-vc/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/obrigado-pce/:path+",
+      "destination": "/obrigado-ce/:path+",
+      "permanent": true
     }
   ]
 }
