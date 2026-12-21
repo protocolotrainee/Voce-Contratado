@@ -2,12 +2,12 @@
   "redirects": [
     {
       "source": "/ig",
-      "destination": "/bio?utm_source=instagram&utm_medium=social&utm_campaign=vc&utm_content=bio_ig",
+      "destination": "https://rodrigomagno.com/bio?utm_source=instagram&utm_medium=social&utm_campaign=vc&utm_content=bio_ig",
       "permanent": false
     },
     {
       "source": "/tiktok",
-      "destination": "/bio?utm_source=tiktok&utm_medium=social&utm_campaign=vc&utm_content=bio_tiktok",
+      "destination": "https://rodrigomagno.com/bio?utm_source=tiktok&utm_medium=social&utm_campaign=vc&utm_content=bio_tiktok",
       "permanent": false
     },
     {
