@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "/bio",
+      "permanent": false
+    },
+    {
       "source": "/VSL",
       "destination": "/bio",
       "permanent": true
